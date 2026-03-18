@@ -97,3 +97,11 @@ InitTestScene*.unity*
 
 # Auto-generated scenes by play mode tests
 /[Aa]ssets/[Ii]nit[Tt]est[Ss]cene*.unity*
+
+CyberTowerGame/[Ll]ibrary/
+CyberTowerGame/[Tt]emp/
+CyberTowerGame/[Oo]bj/
+CyberTowerGame/[Bb]uild/
+CyberTowerGame/[Bb]uilds/
+CyberTowerGame/[Ll]ogs/
+CyberTowerGame/[Uu]ser[Ss]ettings/
