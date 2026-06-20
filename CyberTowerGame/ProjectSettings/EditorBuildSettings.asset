@@ -6,6 +6,9 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/SampleScene.unity
-    guid: 2cda990e2423bbf4892e6590ba056729
+    path: Assets/Scenes/AnaMenu.unity
+    guid: f21e0d0f545a80c42be81276b3e7199a
+  - enabled: 1
+    path: Assets/UI_Sahnesi.unity
+    guid: fc9fc9f972ef12747b27105e15793368
   m_configObjects: {}
